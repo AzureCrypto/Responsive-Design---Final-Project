@@ -1,0 +1,107 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #dedede;
+    padding: 5px;
+    margin: 15px;
+    font-size: 25px;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 1.95em;
+}
+
+h2 {
+    text-align: center;
+}
+
+li {
+    margin-top: 20px;
+}
+
+img {
+    border: 15px solid rgb(255, 255, 255);
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+    box-shadow: #000000 0px 10px 30px;
+}
+
+figcaption {
+    text-align: center;
+    margin-top: 16px;
+}
+
+.label {
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.grid {
+    display: grid;
+    margin: 10px;
+}
+
+@media screen and (min-width: 772px) {
+    .grid {
+        display: grid;
+        grid-template-columns: 45% 45%;
+        justify-content: center;
+    }
+
+    .grid> :last-child {
+        grid-column: span 2;
+    }
+
+    img {
+        border-radius: 50%;
+
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .grid> :nth-child(3n) {
+        grid-column: span 2;
+        max-width: 90%;
+        margin: auto;
+    }
+
+    img {
+        border-radius: 0%;
+    }
+}
+
+@media (prefers-reduced-motion) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #313131;
+    }
+
+    header,
+    main {
+        color: white;
+    }
+
+    figure {
+        color: burlywood;
+    }
+
+    img {
+        border-color: black;
+    }
+
+    footer a {
+        color: #dedede;
+    }
+}
